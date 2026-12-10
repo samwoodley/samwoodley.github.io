@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blueprint for Marketo: privacy policy</title>
+<style>
+  :root { --bg: #FFFFFF; --text: #1B2430; --dim: #4F5B6B; --line: #E1E6ED; --accent: #1B4E9E; --mark: #FFF1B8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12171E; --text: #E6EBF1; --dim: #A7B1BE; --line: #2A3340; --accent: #7EAEF5; --mark: #5C4A00; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { color: var(--text); }
+  .meta { color: var(--dim); margin: 0 0 28px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 3px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Blueprint for Marketo: privacy policy</h1>
+  <p class="meta">Effective 1 December 2026 · Published by Samuel Woodley</p>
+
+  <p>Blueprint for Marketo is a Chrome extension that saves the text of Marketo Engage assets you open, such as a smart campaign's summary, Smart List and Flow, so you can review and export how a programme is built. This policy explains what it reads, where that goes, and how to remove it.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>Everything the extension saves stays in your own browser, on your own computer.</li>
+    <li>Nothing is sent to us or to anyone else. The extension makes no network requests of its own and has no analytics, tracking or advertising.</li>
+    <li>Data only leaves your browser when you export it or copy it yourself.</li>
+  </ul>
+
+  <h2>What it reads</h2>
+  <p>The extension only runs on Marketo Engage pages: <code>experience.adobe.com</code> (Adobe Experience Cloud) and <code>*.marketo.com</code>. On those pages it reads:</p>
+  <ul>
+    <li>The text of the Marketo asset you have open, or that it opens for you when you press <b>Start autopilot</b>: smart campaign summaries, Smart List, Flow and Schedule tabs, and smart list filters.</li>
+    <li>Names and IDs from Marketo's folder tree: programmes, folders, smart campaigns and smart lists, and which folders are open.</li>
+    <li>The page address and title, to tell which asset is open.</li>
+  </ul>
+  <p>Phone numbers and email addresses that appear in filter values are never saved: only how many there were (for example "Mobile Phone Number is not in (926 values)"). Other lists of values are saved in full, unless you switch off <b>Save every value in long lists</b> in Settings: then any list of more than 20 values is saved as a count in the same way. Marketo's People, Members and Results tabs are never saved, as they list people.</p>
+
+  <h2>Where it's kept</h2>
+  <p>Saved text, programme checklists, the folder names it has seen and your settings are kept in the extension's local storage in Chrome (<code>chrome.storage.local</code>) on your computer. They are not synced to your Google account and are not sent to the publisher, to Adobe or to any other party.</p>
+
+  <h2>When it leaves your browser</h2>
+  <p>Only when you choose to: the Download buttons save a Markdown or JSON file to your computer, and the Copy buttons put text on your clipboard. What you do with those files and that text is up to you.</p>
+
+  <h2>Removing it</h2>
+  <p>Press <b>Clear saved</b> in the extension's panel, then <b>Start fresh</b> to confirm, to delete everything it has saved. Removing the extension from Chrome also deletes everything it stored.</p>
+
+  <h2>Permissions it uses</h2>
+  <ul>
+    <li><b>Access to experience.adobe.com and *.marketo.com</b>: to read the Marketo pages described above and show its panel there. It has no access to any other site.</li>
+    <li><b>Scripting</b>: to read the text of Marketo's frames and, when you press <b>Start autopilot</b>, click rows in Marketo's folder tree for you.</li>
+    <li><b>Side panel</b>: to show the extension's panel in Chrome's side panel, beside the Marketo page, if you choose to.</li>
+    <li><b>Storage</b> and <b>unlimited storage</b>: to keep what it saves on your computer; a large programme can exceed Chrome's default limit.</li>
+  </ul>
+
+  <h2>Data use</h2>
+  <p>The extension's use of the information it reads is limited to providing the features described here. It is not sold, not shared with third parties, not used for advertising, and not used to decide anyone's creditworthiness or for lending. This complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:sam.woodley95@gmail.com">sam.woodley95@gmail.com</a>.</p>
+
+  <footer>Marketo, Marketo Engage and Adobe are trademarks of Adobe Inc. Blueprint for Marketo is not made, endorsed or supported by Adobe.</footer>
+</main>
+</body>
+</html>
