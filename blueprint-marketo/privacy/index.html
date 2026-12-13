@@ -25,7 +25,7 @@
 <body>
 <main>
   <h1>Blueprint for Marketo: privacy policy</h1>
-  <p class="meta">Effective 1 December 2026 · Published by Samuel Woodley</p>
+  <p class="meta">Effective 12 December 2026 · Published by Samuel Woodley</p>
 
   <p>Blueprint for Marketo is a Chrome extension that saves the text of Marketo Engage assets you open, such as a smart campaign's summary, Smart List and Flow, so you can review and export how a programme is built. This policy explains what it reads, where that goes, and how to remove it.</p>
 
@@ -39,11 +39,11 @@
   <h2>What it reads</h2>
   <p>The extension only runs on Marketo Engage pages: <code>experience.adobe.com</code> (Adobe Experience Cloud) and <code>*.marketo.com</code>. On those pages it reads:</p>
   <ul>
-    <li>The text of the Marketo asset you have open, or that it opens for you when you press <b>Start autopilot</b>: smart campaign summaries, Smart List, Flow and Schedule tabs, and smart list filters.</li>
+    <li>The text of the Marketo asset you have open, or that it opens for you when you press <b>Start autopilot</b>: smart campaign summaries, Smart List, Flow and Schedule tabs, and smart list filters. With <b>Save the Used By tab</b> switched on in Settings, also each asset's Used By tab: the names of, and links to, what uses it. With <b>Also save what each one is used by</b> on as well, it opens and saves those too, one step out.</li>
     <li>Names and IDs from Marketo's folder tree: programmes, folders, smart campaigns and smart lists, and which folders are open.</li>
-    <li>The page address and title, to tell which asset is open.</li>
+    <li>The page address and title, to tell which asset is open, and the Marketo instance's ID in that address (its Munchkin ID), to keep what's saved from each instance apart.</li>
   </ul>
-  <p>Phone numbers and email addresses that appear in filter values are never saved: only how many there were (for example "Mobile Phone Number is not in (926 values)"). Other lists of values are saved in full, unless you switch off <b>Save every value in long lists</b> in Settings: then any list of more than 20 values is saved as a count in the same way. Marketo's People, Members and Results tabs are never saved, as they list people.</p>
+  <p>Phone numbers and email addresses that appear in filter values are never saved: only how many there were (for example "Mobile Phone Number is not in (926 values)"). Other lists of more than 20 values are saved as a count in the same way, unless you switch on <b>Save every value in long lists</b> in Settings: then they're saved in full. Marketo's People, Members and Results tabs are never saved, as they list people.</p>
 
   <h2>Where it's kept</h2>
   <p>Saved text, programme checklists, the folder names it has seen and your settings are kept in the extension's local storage in Chrome (<code>chrome.storage.local</code>) on your computer. They are not synced to your Google account and are not sent to the publisher, to Adobe or to any other party.</p>
@@ -52,7 +52,7 @@
   <p>Only when you choose to: the Download buttons save a Markdown or JSON file to your computer, and the Copy buttons put text on your clipboard. What you do with those files and that text is up to you.</p>
 
   <h2>Removing it</h2>
-  <p>Press <b>Clear saved</b> in the extension's panel, then <b>Start fresh</b> to confirm, to delete everything it has saved. Removing the extension from Chrome also deletes everything it stored.</p>
+  <p>Press <b>Clear saved</b> in the extension's panel, then <b>Start fresh</b> to confirm, to delete everything it has saved from the Marketo instance you're in. What it has saved from other Marketo instances is listed under Settings › Clear saved, each with its own Delete. Removing the extension from Chrome also deletes everything it stored.</p>
 
   <h2>Permissions it uses</h2>
   <ul>
